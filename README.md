@@ -24,12 +24,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📅 Calendário de contribuições
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DSevero16&bg_color=0d1117&color=bd93f9&line=bd93f9&point=ffffff&area=true&hide_border=true" alt="Gráfico de contribuições" />
-</div>
-
 ## 🌐 Onde me encontrar
 
 <a href="https://www.linkedin.com/in/davi-severo-corado-328a7132a/">
