@@ -2,17 +2,25 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+pode+me+chamar+de+Severo+%F0%9F%91%8B;Rob%C3%B3tica+%7C+C%2B%2B+%26+Python;Sistemas+Embarcados+%26+Eletr%C3%B4nica" alt="Typing SVG" />
 </div>
 
-### 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
-- Meu nome é **Davi**, mas pode me chamar de **Severo** por conta do meu sobrenome.
+- Meu nome é **Davi**, mas pode me chamar de **Severo**, por conta do meu sobrenome.
 - 🎓 Estudante de **Programação e Robótica**.
 - 💻 Programo principalmente em **C++** e **Python**, com noções de **Front-end** e **Back-end**.
-- 🔭 Atualmente trabalhando em: **estudos pessoais e projetos de robótica**.
-- 🌱 Sempre em busca de aprender e evoluir na área de programação e eletrônica.
+- 🔭 Atualmente trabalhando em **estudos pessoais e projetos de robótica**.
+- 🌱 Sempre buscando aprender e evoluir em programação e eletrônica.
 - 💬 Pergunte-me sobre: **Robótica, C++, Python e Eletrônica**.
 - ⚡ Objetivo atual: **montar um seguidor de linha com sistema de sucção**.
 
-### 🛠️ Tecnologias e Ferramentas
+## 🤖 Projeto em andamento: Seguidor de linha
+
+- **Microcontrolador:** ESP32
+- **Sensores:** QTA 8D, multiplexado com CD4051BE
+- **Motores:** driver DRV8833
+- **Controle:** PID
+- **Controle remoto:** receptor IR TL1838
+
+## 🛠️ Tecnologias e Ferramentas
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -24,13 +32,17 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 📊 Atividade e Métricas
+## 📊 Atividade e Métricas
 
 <div align="center">
-  <img src="github-metrics.svg" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
 </div>
 
-### 🌐 Onde me encontrar
+## 🌐 Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-severo-corado-328a7132a/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/severino_iki/)
+<a href="https://www.linkedin.com/in/davi-severo-corado-328a7132a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/severino_iki/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
