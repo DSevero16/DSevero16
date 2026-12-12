@@ -1,4 +1,6 @@
-## Olá, pode me chamar de Severo 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+pode+me+chamar+de+Severo+%F0%9F%91%8B;Rob%C3%B3tica+%7C+C%2B%2B+%26+Python;Sistemas+Embarcados+%26+Eletr%C3%B4nica" alt="Typing SVG" />
+</div>
 
 ### 👨‍💻 Sobre mim
 
@@ -22,11 +24,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 📊 Estatísticas do GitHub
+### 📦 Trabalhos Submetidos
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=DSevero16&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=DSevero16&layout=compact&langs_count=7&theme=dracula" alt="Linguagens mais usadas" />
+  <img src="https://img.shields.io/github/repo-count/DSevero16/DSevero16?style=for-the-badge&label=Reposit%C3%B3rio%20de%20Perfil&color=bd93f9" alt="Repositório de Perfil" />
+  <img src="https://img.shields.io/badge/Trabalhos%20%2F%20Repos%20P%C3%BAblicos-6272a4?style=for-the-badge&logo=github&logoColor=white" alt="Trabalhos Públicos" />
 </div>
 
 ### 🌐 Onde me encontrar
