@@ -1,4 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=125&section=header&text=Davi%20Severo&fontSize=36&fontColor=f8f8f2&fontAlignY=38&desc=Rob%C3%B3tica%20%7C%20Sistemas%20Embarcados%20%7C%20C%2B%2B%20%26%20Python&descSize=15&descAlignY=62" />
 
 ## Olá, pode me chamar de Severo 👋
 
