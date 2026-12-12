@@ -24,11 +24,10 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 📦 Trabalhos Submetidos
+### 📊 Atividade e Métricas
 
 <div align="center">
-  <img src="https://img.shields.io/github/repo-count/DSevero16/DSevero16?style=for-the-badge&label=Reposit%C3%B3rio%20de%20Perfil&color=bd93f9" alt="Repositório de Perfil" />
-  <img src="https://img.shields.io/badge/Trabalhos%20%2F%20Repos%20P%C3%BAblicos-6272a4?style=for-the-badge&logo=github&logoColor=white" alt="Trabalhos Públicos" />
+  <img src="github-metrics.svg" alt="GitHub Metrics" />
 </div>
 
 ### 🌐 Onde me encontrar
