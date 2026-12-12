@@ -7,18 +7,10 @@
 - Meu nome é **Davi**, mas pode me chamar de **Severo**, por conta do meu sobrenome.
 - 🎓 Estudante de **Programação e Robótica**.
 - 💻 Programo principalmente em **C++** e **Python**, com noções de **Front-end** e **Back-end**.
-- 🔭 Atualmente trabalhando em **estudos pessoais e projetos de robótica**.
+- 🔭 Atualmente trabalhando em: **estudos pessoais e projetos de robótica**.
 - 🌱 Sempre buscando aprender e evoluir em programação e eletrônica.
 - 💬 Pergunte-me sobre: **Robótica, C++, Python e Eletrônica**.
 - ⚡ Objetivo atual: **montar um seguidor de linha com sistema de sucção**.
-
-## 🤖 Projeto em andamento: Seguidor de linha
-
-- **Microcontrolador:** ESP32
-- **Sensores:** QTA 8D, multiplexado com CD4051BE
-- **Motores:** driver DRV8833
-- **Controle:** PID
-- **Controle remoto:** receptor IR TL1838
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -32,16 +24,10 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📊 Atividade e Métricas
-
-<div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
-</div>
-
 ## 📅 Calendário de contribuições
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=0d1117&color=bd93f9&line=bd93f9&point=ffffff&area=true&hide_border=true" alt="Gráfico de contribuições" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DSevero16&bg_color=0d1117&color=bd93f9&line=bd93f9&point=ffffff&area=true&hide_border=true" alt="Gráfico de contribuições" />
 </div>
 
 ## 🌐 Onde me encontrar
